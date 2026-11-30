@@ -60,3 +60,7 @@ Content lives in `src/data/`, so text can change without touching the page layou
 ## How this was built
 
 I design the solution and direct AI coding tools to build it. I test it, and nothing ships until I sign it off.
+
+## Licence
+
+Shared for viewing. All rights reserved. You're welcome to read the code. Please ask before you reuse it. The site's words and pictures belong to the charity.
